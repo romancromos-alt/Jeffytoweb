@@ -1,0 +1,63 @@
+<!DOCTYPE html>  
+<html lang="es">  
+<head>  
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <title>NEXUS — Celulares & Tecnología</title>  
+    <link rel="preconnect" href="https://fonts.googleapis.com">  
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>  
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">  
+    <link rel="stylesheet" href="style.css">  
+</head>  
+<body>  
+  
+<header class="topbar">  
+    <div class="logo" onclick="location.reload()">NEXUS</div>  
+    <div class="topbar-actions">  
+        <button class="icon-btn" onclick="toggleCart()" aria-label="Ver carrito">  
+            <span class="cart-icon">🛒</span>  
+            <span class="cart-badge" id="cartBadge">0</span>  
+        </button>  
+    </div>  
+</header>  
+  
+<section class="hero">  
+    <div class="hero-content">  
+        <span class="tag">NUEVA COLECCIÓN 2026</span>  
+        <h1>LOS MEJORES <br><em>CELULARES</em></h1>  
+        <p>Garantía oficial, envío gratis y soporte personalizado vía WhatsApp.</p>  
+    </div>  
+</section>  
+  
+<main class="section">  
+    <div class="section-header">  
+        <h2 class="title">Nuestro <span>Catálogo</span></h2>  
+    </div>  
+    <div class="products-grid" id="productGrid">  
+        </div>  
+</main>  
+  
+<div class="overlay" id="overlay" onclick="toggleCart()"></div>  
+<div class="cart-panel" id="cartPanel">  
+    <div class="cart-header">  
+        <h2>TU PEDIDO</h2>  
+        <button class="close-cart" onclick="toggleCart()">×</button>  
+    </div>  
+    <div class="cart-items" id="cartItems">  
+        </div>  
+    <div class="cart-footer">  
+        <div class="total-row">  
+            <span>Total:</span>  
+            <span id="cartTotal">$0</span>  
+        </div>  
+        <button class="checkout-btn" onclick="sendWhatsAppOrder()">  
+            FINALIZAR POR WHATSAPP ✅  
+        </button>  
+    </div>  
+</div>  
+  
+<div class="toast" id="toast">Producto añadido</div>  
+  
+<script src="script.js"></script>  
+</body>  
+</html>  
